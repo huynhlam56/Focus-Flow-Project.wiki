@@ -1,2 +1,2 @@
 ## Database Schema
-<img width="836" alt="image" src="https://github.com/huynhlam56/Focus-Flow-Project/assets/122338314/d4bf8352-77a5-4bf7-953a-047d95b30b68">
+<img width="763" alt="image" src="https://github.com/huynhlam56/Focus-Flow-Project/assets/122338314/538f4e93-0ad2-4cc5-8951-b20338a45ad3">
