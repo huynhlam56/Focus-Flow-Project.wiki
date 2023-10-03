@@ -20,6 +20,7 @@
 * Logged in users can edit and delete an upcoming event 
 * Logged in users can see all their events on the calendar 
 * Events calendar can be shared with other users 
+* Bonus feature: Implement google maps so user can have directions to their event 
 
 ## 5. Comments 
 * Logged in users can comment on friend's to-do tasks 
