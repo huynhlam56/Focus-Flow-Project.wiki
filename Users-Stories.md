@@ -14,7 +14,7 @@ As a current logged in user...
 ## Notes
 As a current logged in user...
 * C: I want to be able to write notes for a task
-* R: I want to be able to see my notes on aa task 
+* R: I want to be able to see my notes on a task 
 * U: I want to be able to update/edit my notes if anything changes
 * D: I want to be able to delete note on the tag if it is no longer relevant 
 
@@ -25,4 +25,9 @@ As a current logged in user, I want to be able to...
 * U: Update my event if anything changes
 * D: Delete event if it is no longer relevant 
 
-## 
+## Comments
+As a current logged in user, I want to be able to...
+* C: create comments under a friends task if they shared it with me 
+* R: Read all comments under a task
+* U: Update my own comment
+* D: Delete my comment
