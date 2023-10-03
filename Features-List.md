@@ -24,7 +24,7 @@
 * Logged in users can edit and delete their own comment
 * All users can see the task's comment sections 
 
-# 6. Friends
+## 6. Friends
 * Logged in users can add friends by email 
 * Logged in users can delete or block a friend 
 
