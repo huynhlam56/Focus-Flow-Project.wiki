@@ -13,6 +13,8 @@
 * Logged in users can create notes on a task 
 * Logged in users can edit and delete notes on a task 
 
+# FUTURE IMPLEMENTATIONS: 
+
 ## 4. Events 
 * Logged in users can create upcoming events on the calendar 
 * Logged in users can edit and delete an upcoming event 
