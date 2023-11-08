@@ -1,5 +1,5 @@
 ## Landing Page: 
-![image](https://github.com/huynhlam56/Focus-Flow-Project/assets/122338314/2a1bf746-6af4-47e9-b758-20503fbb433b)
+<img width="879" alt="Screenshot 2023-11-07 at 6 45 47 PM" src="https://github.com/huynhlam56/Focus-Flow-Project/assets/122338314/1d99b147-d748-49f2-b502-edfe2a7a00da">
 
 
 ## User Home Page: 
